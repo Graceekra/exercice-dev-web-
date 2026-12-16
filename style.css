@@ -6,6 +6,10 @@ body{
     margin: 40px auto;
     padding: 20px;    
 }
+.avatar{
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
 main{
     background-color:#ffffff;
     padding: 25px;
