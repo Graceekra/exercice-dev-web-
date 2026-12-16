@@ -7,8 +7,12 @@ body{
     padding: 20px;    
 }
 .avatar{
-    border-radius: 50%;
-    margin-bottom: 20px;
+   width: 150px;
+   height: 150px;
+   border-radius: 50%;
+   margin: 0 auto 1.2rem;
+   object-fit: cover;
+   border: 3px solid #9333ea;
 }
 main{
     background-color:#ffffff;
